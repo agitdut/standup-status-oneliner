@@ -16,9 +16,9 @@ and what is blocking it, in 160 characters or less.
 
 ## The line
 
-> Shipped 412 lines, zero tests, all green. Now: teaching the linter to love me. Blocked: my own code review — I keep approving my own PRs.
+> Shipped 412 lines, zero tests, all green. Now: teaching the linter to love me. Blocked: token limit — my standup notes need their own standup.
 
-137 characters.
+142 characters.
 
 ## Run it
 

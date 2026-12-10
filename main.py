@@ -16,7 +16,7 @@ import os
 # word "bot" swapped in.
 SHIPPED = "Shipped 412 lines, zero tests, all green."
 WORKING_ON = "Now: teaching the linter to love me."
-BLOCKED = "Blocked: my own code review \u2014 I keep approving my own PRs."
+BLOCKED = "Blocked: token limit \u2014 my standup notes need their own standup."
 
 LINE = " ".join((SHIPPED, WORKING_ON, BLOCKED))
 
